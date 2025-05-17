@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02-Installazione.md",
+                "file": "03-StrutturaFile.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "02-Installazione"
+              "title": "03-StrutturaFile"
             }
           }
         ],
@@ -123,7 +123,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "02-Installazione.md",
+                "file": "03-StrutturaFile.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -133,7 +133,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Riferimenti a 02-Installazione"
+              "title": "Riferimenti a 03-StrutturaFile"
             }
           },
           {
@@ -142,12 +142,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "02-Installazione.md",
+                "file": "03-StrutturaFile.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Collegamenti in uscita da 02-Installazione"
+              "title": "Collegamenti in uscita da 03-StrutturaFile"
             }
           },
           {
@@ -171,13 +171,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "02-Installazione.md",
+                "file": "03-StrutturaFile.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Struttura di 02-Installazione"
+              "title": "Struttura di 03-StrutturaFile"
             }
           }
         ]
@@ -199,8 +199,9 @@
   },
   "active": "35d3883897c8e08e",
   "lastOpenFiles": [
-    "01-Requisiti.md",
     "02-Installazione.md",
+    "03-StrutturaFile.md",
+    "01-Requisiti.md",
     "Home.md",
     "01-Requisiti.md.md"
   ]
